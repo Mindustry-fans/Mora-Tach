@@ -77,7 +77,7 @@ proxima.generator = extend(SerpuloPlanetGenerator, {
 proxima.bloom = false;          // 是否启用泛光效果
 proxima.accessible = true;      // 是否可访问（在行星菜单显示）
 proxima.visible = true;         // 是否可见
-proxima.localizedName = "proxima"; // 本地化名称（有翻译文件可省略）
+proxima.localizedName = "比邻星"; // 本地化名称（有翻译文件可省略）
 proxima.alwaysUnlocked = true;  // 是否始终解锁（无需研究）
 
 // ================================
@@ -136,6 +136,8 @@ sector1.alwaysUnlocked = false;              // 是否无需解锁
 sector1.addStartingItems = true;            // 是否添加起始资源
 sector1.captureWave = 9;                    // 占领所需波次
 sector1.localizedName = "零号区块";         // 本地化名称
+sector1.requireUnlock = true;
+sector1.shieldSectors.add(Vars.content.sector("planetaryTerminal"))
 
 // 创建第二个区块预设示例
 // const sector2 = new SectorPreset("进阶区域", proxima, 1);
