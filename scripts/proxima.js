@@ -30,11 +30,11 @@ function color(c) {
 proxima.generator = extend(SerpuloPlanetGenerator, {
     // 地形颜色数组（用于噪声生成）
     arr: [
-        color("FFFFFF"), // 颜色1
-        color("FFFFFF"), // 颜色2
-        color("FFFFFF"), // 颜色3
-        color("FFFFFF"), // 颜色4
-        color("FFFFFF"), // 颜色5
+        color("123A6B"), // 颜色1
+        color("1B548E"), // 颜色2
+        color("246EAE"), // 颜色3
+        color("3689CE"), // 颜色4
+        color("63B8F0"), // 颜色5
         // 可添加更多颜色...
     ],
     
@@ -78,7 +78,7 @@ proxima.bloom = false;          // 是否启用泛光效果
 proxima.accessible = true;      // 是否可访问（在行星菜单显示）
 proxima.visible = true;         // 是否可见
 proxima.localizedName = "比邻星"; // 本地化名称（有翻译文件可省略）
-proxima.alwaysUnlocked = true;  // 是否始终解锁（无需研究）
+proxima.alwaysUnlocked = false;  // 是否始终解锁（无需研究）
 
 // ================================
 // 4. 行星物理与轨道属性
@@ -93,7 +93,7 @@ proxima.atmosphereRadOut = 0.5; // 大气层外半径
 // 5. 行星环境与颜色
 // ================================
 
-proxima.atmosphereColor = proxima.lightColor = Color.valueOf("2F333C"); // 大气/光照颜色
+proxima.atmosphereColor = proxima.lightColor = Color.valueOf("246EAE"); // 大气/光照颜色
 proxima.defaultEnv = Env.spores | Env.terrestrial; // 默认环境（孢子+陆地）
 
 // ================================
