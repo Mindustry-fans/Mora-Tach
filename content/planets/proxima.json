@@ -1,6 +1,6 @@
 {
   "localizedName": "比邻星",
-  "defaultCore": "核心",
+  "defaultCore": "coreShard",
   "parent": "sun",
   "solarSystem": "sun",
   "hiddenItems": [],
