@@ -11,5 +11,8 @@
   "radius": 1.0,
   "startSector": 0,
   "totalHeight": 22,
-  "totalWidth": 22
+  "totalWidth": 22,
+  "generator": {
+    "type": "AsteroidGenerator"
+  }
 }
