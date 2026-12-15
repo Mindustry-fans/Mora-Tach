@@ -66,7 +66,7 @@ proxima.generator = extend(SerpuloPlanetGenerator, {
     
     // 是否允许着陆（true=允许，false=禁止）
     allowLanding(sector) {
-        return false; // 示例：禁止着陆
+        return true; // 示例：禁止着陆
     }
 });
 
@@ -157,7 +157,7 @@ exports.proxima = proxima;
 
 // 导出区块预设
 exports.sector1 = sector1;
-exports.sector2 = sector2;
+// exports.sector2 = sector2;
 
 // ================================
 // 使用说明：
