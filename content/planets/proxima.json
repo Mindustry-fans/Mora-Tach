@@ -70,7 +70,7 @@
   "rotateTime": 750,
   "atmosphereRadIn": 0,
   "atmosphereRadOut": 0.3,
-  "radius": 1.6,
+  "radius": 1,
   "sectorSize": 3,
   "minZoom": 0.01,
   "drawOrbit": true,
