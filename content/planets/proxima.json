@@ -1,0 +1,15 @@
+{
+  "type": "Planet",
+  "name": "proxima",
+  "localizedName": "比邻星",
+  "atmosphereColor": "#3E8ED0",
+  "baseColor": "#246EAE",
+  "description": "新的宜居星球？",
+  "orbitRadius": 1.5,
+  "orbitTime": 7200.0,
+  "parent": "sun",
+  "radius": 1.0,
+  "startSector": 0,
+  "totalHeight": 22,
+  "totalWidth": 22
+}
