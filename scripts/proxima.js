@@ -78,7 +78,7 @@ proxima.bloom = false;          // 是否启用泛光效果
 proxima.accessible = true;      // 是否可访问（在行星菜单显示）
 proxima.visible = true;         // 是否可见
 proxima.localizedName = "比邻星"; // 本地化名称（有翻译文件可省略）
-proxima.alwaysUnlocked = false;  // 是否始终解锁（无需研究）
+proxima.alwaysUnlocked = true;  // 是否始终解锁（无需研究）
 
 // ================================
 // 4. 行星物理与轨道属性
