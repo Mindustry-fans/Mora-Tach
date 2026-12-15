@@ -1,0 +1,10 @@
+bundles存放本地化文件
+content存放你写的hjson json
+maps存放地图的msav
+scripts放js文件
+shaders放着色器文件
+music放音乐文件
+sounds放音效文件
+sprites放贴图
+地形相关的都必须放在sprites/blocks/environment
+必须！！！

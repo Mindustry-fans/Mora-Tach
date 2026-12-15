@@ -1,0 +1,6 @@
+name: "MoraTech"//内部名
+displayName: "星际科技"//显示名
+author: "苍谜"//作者
+description: "星际传输有没有搞头"//简介
+version: 1.0//模组版本
+minGameVersion: 146//需求最低版本
